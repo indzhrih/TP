@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F1F5F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:focusableInTouchMode="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/header_bg"
+            android:padding="16dp"
+            android:orientation="vertical">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+                <ImageView
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_calculator"
+                    android:contentDescription="Значок калькулятора" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="12dp">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Лабораторная работа №8"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Вариант 10 · Java"
+                        android:textSize="14sp"
+                        android:textColor="#D9E9F7" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/formula"
+                android:textSize="17sp"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="14dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Исходные данные"
+                android:textColor="#163753"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="6dp">
+                    <TextView style="@style/FieldLabel" android:text="Число a" android:labelFor="@+id/inputA" />
+                    <EditText style="@style/NumberField" android:id="@id/inputA" android:hint="2" android:imeOptions="actionNext" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="6dp">
+                    <TextView style="@style/FieldLabel" android:text="Число b" android:labelFor="@+id/inputB" />
+                    <EditText style="@style/NumberField" android:id="@id/inputB" android:hint="6" android:imeOptions="actionNext" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="10dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="6dp">
+                    <TextView style="@style/FieldLabel" android:text="Число c" android:labelFor="@+id/inputC" />
+                    <EditText style="@style/NumberField" android:id="@id/inputC" android:hint="3" android:imeOptions="actionNext" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="6dp">
+                    <TextView style="@style/FieldLabel" android:text="Число d" android:labelFor="@+id/inputD" />
+                    <EditText style="@style/NumberField" android:id="@id/inputD" android:hint="2" android:imeOptions="actionDone" />
+                </LinearLayout>
+            </LinearLayout>
+            <CheckBox
+                android:id="@+id/positiveOnly"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="44dp"
+                android:layout_marginTop="8dp"
+                android:text="Только положительные числа"
+                android:textColor="#29435C"
+                android:textSize="14sp" />
+            <CheckBox
+                android:id="@+id/showSteps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="44dp"
+                android:checked="true"
+                android:text="Показывать ход вычислений"
+                android:textColor="#29435C"
+                android:textSize="14sp" />
+            <TextView style="@style/FieldLabel" android:layout_marginTop="6dp" android:text="Точность результата" android:labelFor="@+id/precision" />
+            <Spinner
+                android:id="@id/precision"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:spinnerMode="dropdown"
+                android:layout_marginTop="4dp"
+                android:backgroundTint="#185A9D" />
+            <Button
+                android:id="@+id/btnCalculate"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#185A9D"
+                android:text="Вычислить"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnExample" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="Пример" android:textAllCaps="false" />
+                <Button android:id="@+id/btnClear" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="Очистить" android:textAllCaps="false" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/resultCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="14dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Результат"
+                android:textSize="14sp"
+                android:textColor="#526D82"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/resultText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Введите числа и нажмите «Вычислить»."
+                android:textColor="#163753"
+                android:textSize="18sp"
+                android:accessibilityLiveRegion="polite"
+                android:textIsSelectable="true"
+                android:freezesText="true" />
+            <TextView
+                android:id="@+id/stepsText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="#526D82"
+                android:textSize="14sp"
+                android:visibility="gone"
+                android:textIsSelectable="true" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/swipeArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/gesture_bg"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="← Свайп влево: справка"
+            android:textColor="#185A9D"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true" />
+        <Button
+            android:id="@+id/btnHelp"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="4dp"
+            android:text="О программе / справка"
+            android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>
