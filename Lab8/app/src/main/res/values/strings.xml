@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лабораторная №8</string>
+    <string name="formula">Y = (3c + b/a) / (c × d / (b − d))</string>
+    <string-array name="precision_options">
+        <item>2 знака после запятой</item>
+        <item>4 знака после запятой</item>
+        <item>6 знаков после запятой</item>
+    </string-array>
+</resources>

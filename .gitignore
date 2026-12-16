@@ -1,1 +1,9 @@
-# Empty .gitignore file
+/Lab8/.gradle/
+/Lab8/.idea/
+/Lab8/.kotlin/
+/Lab8/local.properties
+/Lab8/**/build/
+/Lab8/**/*.iml
+/Lab8/**/*.apk
+/Lab8/**/*.aab
+/Lab8/gradle/wrapper/*.download
